@@ -1,0 +1,30 @@
+prefix: '&8[&#FFD600xTrap&8]'
+
+trap-placed: ''
+trap-expired: ''
+trap-cooldown: '%prefix% &fПодождите &#FFD600%cooldown% сек. &fперед использованием'
+trap-cant-place: '%prefix% &cЗдесь нельзя ставить ловушку!'
+trap-too-close: '%prefix% &fСлишком близко к другой ловушке! Минимальная дистанция:
+  &#FFD6003 блока'
+no-permission: '%prefix% &cУ вас нет прав на эту команду!'
+player-not-found: '%prefix% &cИгрок не найден!'
+trap-not-found: '%prefix% &cЛовушка с таким названием не найдена!'
+config-reloaded: '%prefix% &aКонфигурация успешно перезагружена!'
+
+trap-give: '%prefix% &fВыдано &#FFD600%amount%x &fловушка &#FFD600%trap_type% &fигроку
+  &#FFD600%player%'
+skin-give: '%prefix% &fВыдано &#FFD600%amount%x &fскин &#FFD600%skin_id% &fигроку
+  &#FFD600%player%'
+
+skin-activated: '%prefix% &fСкин &#FFD600%skin_name% &fактивирован!'
+skin-deactivated: '%prefix% &fСкин &#FFD600%skin_name% &fдеактивирован!'
+skin-already-active: '%prefix% &fУ вас уже активирован этот скин!'
+skin-received: '%prefix% &f+ &#FFD600%amount% &fсвитков &#FFD600%skin_name%'
+skin-no-access: '%prefix% &cУ вас нет этого скина!'
+skin-not-found: '%prefix% &cСкин не найден!'
+
+effects-blocked: '%prefix% &cЭффект &#FFD600%effect% &cзаблокирован ловушкой!'
+effects-applied: '%prefix% &fНа вас наложены эффекты ловушки!'
+effects-cleared: '%prefix% &fЭффекты ловушки сняты!'
+
+region-blocked: '%prefix% &cВы не можете использовать это в данной области!'

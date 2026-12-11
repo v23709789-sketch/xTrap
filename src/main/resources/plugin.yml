@@ -1,0 +1,37 @@
+name: xTrap
+version: 3.1
+main: me.xtrap.XTrap
+api-version: "1.16"
+author: CrazyX
+depend:
+  - WorldEdit
+  - WorldGuard
+
+commands:
+  xtrap:
+    description: Основная команда плагина xTrap
+    usage: /xtrap <give|reload>
+    aliases: [trap]
+  tskins:
+    description: Открыть меню скинов
+    usage: /tskins
+  ts:
+    description: Открыть меню скинов
+    usage: /ts
+  trap-skins:
+    description: Открыть меню скинов
+    usage: /trap-skins
+
+permissions:
+  xtrap.give:
+    description: Выдача ловушек и скинов
+    default: op
+  xtrap.reload:
+    description: Перезагрузка конфига
+    default: op
+  xtrap.use:
+    description: Использование ловушек
+    default: true
+  xtrap.skins:
+    description: Доступ к меню скинов
+    default: true

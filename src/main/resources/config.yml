@@ -1,0 +1,29 @@
+traps:
+  trap:
+    material: NETHERITE_SCRAP
+    name: '&#FF8C00[✦] Ловушка'
+    lore:
+      - ''
+      - '&8Особенности:'
+      - ' &f- создает &#FF8C00ловушку&f; размером &#FF8C003x3&f;'
+      - ' &f- через &#FF8C00некоторое время&f; пропадает'
+    schematic: "trap"
+    duration: 25
+    cooldown: 30
+    sound_place: BLOCK_PISTON_EXTEND
+    sound_despawn: BLOCK_PISTON_CONTRACT
+    enchanted: false
+    hide_enchants: true
+    hide_attributes: true
+    custom_model_data: 1000
+    wg_flags:
+      block-break: deny
+      block-place: deny
+      pvp: allow
+
+exclude-regions:
+  - "spawn"
+  - "admin"
+
+allowed-regions:
+  - "pvp"

@@ -1,0 +1,386 @@
+deadly_trap:
+  name: "&8« &4Свиток Погибели &8»"
+  duration_bonus: 5
+
+  particles:
+    enabled: true
+    type: "DRAGON_BREATH"
+    shape: "hemisphere"
+    color: "#C000FF"
+    size: 1.5
+    width: 6.0
+    height: 5.0
+    length: 6.0
+    offset_x: 0.0
+    offset_y: -0.5
+    offset_z: 0.0
+    density: 0.3
+    count: 2
+    rotation_speed: 0.3
+    through_blocks: false
+
+    animation:
+      enabled: true
+      pulse_speed: 0.8
+      pulse_min: 0.9
+      pulse_max: 1.1
+      color_cycle: false
+      color_cycle_speed: 1.0
+
+    layers:
+      portal_ring_base:
+        enabled: true
+        type: "PORTAL"
+        shape: "ring"
+        offset_y: -0.8
+        scale: 2.2
+        color: "#9B00FF"
+        rotation_speed: -0.3
+
+      portal_ring_low:
+        enabled: true
+        type: "PORTAL"
+        shape: "ring"
+        offset_y: -0.3
+        scale: 2.0
+        color: "#B500FF"
+        rotation_speed: 0.4
+
+      portal_ring_mid:
+        enabled: true
+        type: "PORTAL"
+        shape: "ring"
+        offset_y: 0.3
+        scale: 1.8
+        color: "#C000FF"
+        rotation_speed: -0.35
+
+      soul_sphere_low:
+        enabled: true
+        type: "SOUL_FIRE_FLAME"
+        shape: "sphere"
+        offset_y: 0.2
+        scale: 2.5
+        color: "#E100FF"
+        rotation_speed: 0.2
+
+      end_rod_orbit:
+        enabled: true
+        type: "END_ROD"
+        shape: "ring"
+        offset_y: 0.5
+        scale: 2.0
+        color: "#FFFFFF"
+        rotation_speed: 0.6
+
+      flame_ring_mid:
+        enabled: true
+        type: "SOUL_FIRE_FLAME"
+        shape: "ring"
+        offset_y: 1.2
+        scale: 1.8
+        color: "#D400FF"
+        rotation_speed: -0.5
+
+      spiral_top:
+        enabled: true
+        type: "DRAGON_BREATH"
+        shape: "sphere"
+        offset_y: 1.5
+        scale: 0.8
+        color: "#FF00FF"
+        rotation_speed: 0.5
+
+  on_activate:
+    - "sound UI_TOAST_CHALLENGE_COMPLETE 1.0 1.0"
+    - "sound ENTITY_WITHER_BREAK_BLOCK 1.0 1.0"
+  on_enter:
+    - "sound ENTITY_WITHER_HURT 1.0 1.0"
+  ally_effects:
+    - "chorus_teleport deny 7"
+    - "ender_pearl deny 7"
+    - "speed 1 20"
+    - "resistance 1 15"
+  enemy_effects:
+    - "chorus_teleport deny 7"
+    - "ender_pearl deny 7"
+    - "blindness 5"
+    - "slowness 2 10"
+    - "weakness 1 10"
+  on_exit:
+    - "effects clear"
+  on_despawn:
+    - "sound BLOCK_FIRE_EXTINGUISH 1.0 1.0"
+    - "effects clear_all"
+  schematic: "deadly_trap"
+  item_skin:
+    material: PAPER
+    name: "&8« &4Свиток Погибели &8»"
+    lore:
+      - "&7Древний свиток тёмной магии"
+      - ""
+      - "&4Владельцу:"
+      - "&7 ▪ Блокировка телепортации"
+      - "&7 ▪ Запрет жемчугов Эндера"
+      - "&7 ▪ Скорость I (20 сек)"
+      - "&7 ▪ Сопротивление I (15 сек)"
+      - ""
+      - "&4Врагам:"
+      - "&7 ▪ Блокировка телепортации"
+      - "&7 ▪ Запрет жемчугов Эндера"
+      - "&7 ▪ Слепота II (5 сек)"
+      - "&7 ▪ Замедление II (10 сек)"
+      - "&7 ▪ Слабость I (10 сек)"
+      - ""
+      - "&4ПКМ &7- активировать скин"
+      - ""
+      - "&8⚰ Одноразовый"
+    enchanted: true
+    hide_attributes: true
+    hide_enchants: true
+    custom_model_data: 1001
+
+inevitable_trap:
+  name: "&8« &7Неизбежный свиток &8»"
+  duration_bonus: 4
+  schematic: "inevitable_trap"
+
+  particles:
+    enabled: true
+    type: "FLAME"
+    shape: "cylinder"
+    color: "#00FF00"
+    size: 1.0
+    width: 4.5
+    height: 4.0
+    length: 4.5
+    offset_x: 0.0
+    offset_y: 1.0
+    offset_z: 0.0
+    density: 0.3
+    count: 2
+    rotation_speed: 0.3
+    through_blocks: false
+
+    animation:
+      enabled: true
+      pulse_speed: 0.6
+      pulse_min: 0.9
+      pulse_max: 1.1
+      color_cycle: false
+      color_cycle_speed: 1.0
+
+    layers:
+      green_flame_ring:
+        enabled: true
+        type: "FLAME"
+        shape: "ring"
+        offset_y: 0.2
+        scale: 2.2
+        color: "#00FF00"
+        rotation_speed: -0.4
+
+      spiral_bottom:
+        enabled: true
+        type: "FLAME"
+        shape: "ring"
+        offset_y: 0.8
+        scale: 1.5
+        color: "#33FF33"
+        rotation_speed: 0.5
+
+      emerald_sphere:
+        enabled: true
+        type: "HAPPY_VILLAGER"
+        shape: "sphere"
+        offset_y: 1.0
+        scale: 2.0
+        color: "#00FF00"
+        rotation_speed: 0.3
+
+      flame_top:
+        enabled: true
+        type: "FLAME"
+        shape: "ring"
+        offset_y: 2.2
+        scale: 1.8
+        color: "#66FF66"
+        rotation_speed: -0.4
+
+      toxic_mist:
+        enabled: true
+        type: "SNEEZE"
+        shape: "hemisphere"
+        offset_y: 0.5
+        scale: 1.5
+        color: "#00FF00"
+        rotation_speed: 0.2
+
+  on_activate:
+    - "sound ENTITY_WITHER_BREAK_BLOCK 1.0 1.0"
+  ally_effects:
+    - "chorus_teleport deny 5"
+    - "regeneration 1 12"
+  enemy_effects:
+    - "slowness 1 8"
+    - "chorus_teleport deny 5"
+  on_exit:
+    - "effects clear"
+  on_despawn:
+    - "sound BLOCK_BUBBLE_COLUMN_UPWARDS_AMBIENT 1.0 1.0"
+    - "effects clear_all"
+
+  item_skin:
+    material: PAPER
+    name: "&8« &7Неизбежный свиток &8»"
+    lore:
+      - "&7Мешок со смертоносными спорами"
+      - ""
+      - "&8Владельцу:"
+      - "&7 ▪ Блокировка телепортации"
+      - "&7 ▪ Регенерация II (12 сек)"
+      - ""
+      - "&8Врагам:"
+      - "&7 ▪ Блокировка телепортации"
+      - "&7 ▪ Замедление I (8 сек)"
+      - ""
+      - "&aПКМ &7- активировать скин"
+      - ""
+      - "&8☣ Одноразовый"
+    enchanted: true
+    hide_attributes: true
+    hide_enchants: true
+    custom_model_data: 1003
+
+shadow_trap:
+  name: "&8« &8Свиток Каменных Теней &8»"
+  duration_bonus: 6
+
+  particles:
+    enabled: true
+    type: "SOUL_FIRE_FLAME"
+    shape: "sphere"
+    color: "#6600CC"
+    size: 3.5
+    width: 5.0
+    height: 4.5
+    length: 5.0
+    offset_x: 0.0
+    offset_y: 0.5
+    offset_z: 0.0
+    density: 0.5
+    count: 2
+    rotation_speed: 0.5
+    through_blocks: false
+
+    animation:
+      enabled: true
+      pulse_speed: 1.0
+      pulse_min: 0.8
+      pulse_max: 1.2
+      color_cycle: true
+      color_cycle_speed: 0.8
+
+    layers:
+      shadow_core:
+        enabled: true
+        type: "SMOKE_NORMAL"
+        shape: "sphere"
+        offset_y: 0.5
+        scale: 1.8
+        color: "#330066"
+        rotation_speed: -0.6
+
+      shadow_tendrils:
+        enabled: true
+        type: "SMOKE_LARGE"
+        shape: "sphere"
+        offset_y: 0.5
+        scale: 2.8
+        rotation_speed: 0.3
+
+      dark_ring_bottom:
+        enabled: true
+        type: "SOUL_FIRE_FLAME"
+        shape: "ring"
+        offset_y: 0.1
+        scale: 2.3
+        color: "#440088"
+        rotation_speed: 0.4
+
+      dark_ring_top:
+        enabled: true
+        type: "SOUL_FIRE_FLAME"
+        shape: "ring"
+        offset_y: 2.0
+        scale: 2.0
+        color: "#5500AA"
+        rotation_speed: -0.4
+
+      void_spiral:
+        enabled: true
+        type: "SOUL_FIRE_FLAME"
+        shape: "sphere"
+        offset_y: 1.0
+        scale: 1.5
+        color: "#330066"
+        rotation_speed: 0.7
+
+      dark_mist:
+        enabled: true
+        type: "SMOKE_LARGE"
+        shape: "hemisphere"
+        offset_y: 0.3
+        scale: 2.0
+        color: "#220044"
+        rotation_speed: 0.2
+
+      portal_gate:
+        enabled: true
+        type: "PORTAL"
+        shape: "ring"
+        offset_y: 1.0
+        scale: 2.2
+        color: "#7700CC"
+        rotation_speed: -0.5
+
+  on_activate:
+    - "sound ENTITY_ILLUSIONER_MIRROR_MOVE 1.0 1.0"
+    - "sound BLOCK_CONDUIT_AMBIENT 0.8 0.5"
+  on_enter:
+    - "sound ENTITY_ELDER_GUARDIAN_CURSE 1.0 1.0"
+  ally_effects:
+    - "invisibility 15"
+    - "speed 1 15"
+  enemy_effects:
+    - "blindness 4"
+    - "slowness 2 12"
+    - "weakness 1 10"
+  on_exit:
+    - "effects clear"
+  on_despawn:
+    - "sound ENTITY_ILLUSIONER_CAST_SPELL 1.0 1.0"
+    - "effects clear_all"
+  schematic: "shadow_trap"
+  item_skin:
+    material: PAPER
+    name: "&8« &8Свиток Каменных Теней &8»"
+    lore:
+      - "&7Камень, поглощающий свет"
+      - ""
+      - "&8Владельцу:"
+      - "&7 ▪ Невидимость (15 сек)"
+      - "&7 ▪ Скорость I (15 сек)"
+      - ""
+      - "&8Врагам:"
+      - "&7 ▪ Слепота (4 сек)"
+      - "&7 ▪ Замедление II (12 сек)"
+      - "&7 ▪ Слабость I (10 сек)"
+      - ""
+      - "&8ПКМ &7- активировать скин"
+      - ""
+      - "&8☾ Одноразовый"
+    enchanted: true
+    hide_attributes: true
+    hide_enchants: true
+    custom_model_data: 1004
